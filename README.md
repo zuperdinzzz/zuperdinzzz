@@ -46,10 +46,19 @@ I use this space to explore software, experiment with ideas, and share projects.
 - GitHub: [@dinzzz729](https://github.com/dinzzz729)
 
 ---
-<h2 align="center">🤖 GitHub Stats 🤖</h2>
+
+<h2 align="center">
+🤖 GitHub Stats 🤖
+</h2>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dinzzz729&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinzzz729&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dinzzz729&show_icons=true&hide_border=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dinzzz729&show_icons=true&hide_border=true&theme=default" alt="Overview" />
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dinzzz729&layout=compact&hide_border=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinzzz729&layout=compact&hide_border=true&theme=default" alt="Languages" />
+</picture>
 </div>
 
 <h2 align="center">📈 GitHub Activity 📈</h2>
