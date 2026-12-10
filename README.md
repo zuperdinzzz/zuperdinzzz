@@ -11,7 +11,7 @@
 
 ## 🌟 Software & Creative Tech Enthusiast 🚀
 
-![Profile views](https://komarev.com/ghpvc/?username=dinzzz729&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=zuperdinzzz&style=flat-square)
 
 I use this space to explore software, experiment with ideas, and share projects. I'm especially curious about web development, creative tools, and automation.
 
@@ -43,7 +43,7 @@ I use this space to explore software, experiment with ideas, and share projects.
 
 ### 🌐 Get in Touch
 
-- GitHub: [@dinzzz729](https://github.com/dinzzz729)
+- GitHub: [@dinzzz729](https://github.com/zuperdinzzz)
 
 ---
 
@@ -52,24 +52,24 @@ I use this space to explore software, experiment with ideas, and share projects.
 </h2>
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dinzzz729&show_icons=true&hide_border=true&theme=github_dark" />
-  <img src="https://github-readme-stats.vercel.app/api?username=dinzzz729&show_icons=true&hide_border=true&theme=default" alt="Overview" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zuperdinzzz&show_icons=true&hide_border=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zuperdinzzz&show_icons=true&hide_border=true&theme=default" alt="Overview" />
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dinzzz729&layout=compact&hide_border=true&theme=github_dark" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinzzz729&layout=compact&hide_border=true&theme=default" alt="Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zuperdinzzz&layout=compact&hide_border=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuperdinzzz&layout=compact&hide_border=true&theme=default" alt="Languages" />
 </picture>
 </div>
 
 <h2 align="center">📈 GitHub Activity 📈</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dinzzz729/dinzzz729/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dinzzz729/dinzzz729/output/github-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/dinzzz729/dinzzz729/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" />
 </picture>
 
-[![GitHub activity graph](https://github-act-graph.rodriaum.com/graph?username=dinzzz729&bg_color=09090B&color=FAFAFA&line=FAFAFA&point=FAFAFA&area=true&hide_border=true)](https://github.com/dinzzz729)
+[![GitHub activity graph](https://github-act-graph.rodriaum.com/graph?username=zuperdinzzz&bg_color=09090B&color=FAFAFA&line=FAFAFA&point=FAFAFA&area=true&hide_border=true)](https://github.com/zuperdinzzz)
 
 <p align="center">
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" alt="Animated decoration" />
