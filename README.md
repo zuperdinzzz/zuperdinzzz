@@ -1,4 +1,4 @@
-<!-- Profile README for dinzzz729 -->
+<!-- Profile README for zuperdinzzz -->
 
 <h1 align="center">
   <p>
@@ -38,12 +38,12 @@ I use this space to explore software, experiment with ideas, and share projects.
 <h2 align="center">🤝 Connect with Me 🤝</h2>
 <p align="center">You can find me here:</p>
 <p align="center">
-  <a href="https://github.com/dinzzz729"><img src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/github.svg" width="32" alt="GitHub" /></a>
+  <a href="https://github.com/zuperdinzzz"><img src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/github.svg" width="32" alt="GitHub" /></a>
 </p>
 
 ### 🌐 Get in Touch
 
-- GitHub: [@dinzzz729](https://github.com/zuperdinzzz)
+- GitHub: [@zuperdinzzz](https://github.com/zuperdinzzz)
 
 ---
 
