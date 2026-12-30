@@ -5,7 +5,7 @@
 <img src="./animated-name.svg" width="420" alt="zuperdinzzz" />
 
 <a href="https://zuperdinzzz.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2EA043&center=true&vCenter=true&width=640&lines=Editing+sampai+lupa+waktu;Ctrl%2BZ+penyelamat+hidup;Respawn+lebih+cepat+dari+move+on;Bug%3F+Itu+fitur+tersembunyi;AFK%2C+tapi+tetap+online;Dunia+digital%2C+rumah+kedua" alt="Editing sampai lupa waktu, Ctrl+Z penyelamat hidup, respawn lebih cepat dari move on" />
+  <img src="./typing-text.svg" width="700" alt="Teks berjalan: Editing sampai lupa waktu, Ctrl+Z penyelamat hidup, Respawn lebih cepat dari move on" />
 </a>
 
 **Editing · Game · Open-source · Arch Linux**
