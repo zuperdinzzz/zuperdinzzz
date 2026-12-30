@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="Banner animasi zuperdinzzz" />
+
 # zuperdinzzz
 
 <a href="https://zuperdinzzz.vercel.app/">
@@ -38,7 +40,7 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 | Proyek | Deskripsi |
 | --- | --- |
 | 💰 **[DompetMe](https://github.com/zuperdinzzz/dompetme)** | Aplikasi keuangan pribadi gratis & open-source, local-first dan self-hosted untuk Android, Linux, dan Windows. Data tetap di perangkatmu, tanpa cloud pihak ketiga. |
-| 🚫 **[Anti-Slop](https://github.com/zuperdinzzz/anti-slop)** | Skill anti-slop untuk AI coding assistant: UI, copywriting, aksesibilitas, layout mobile, dan komentar kode yang tidak generik. |
+| 📱 **[DroidVentoy](https://github.com/zuperdinzzz/droidventoy)** | Repo DroidVentoy saya. |
 | 🔗 **[Bio Link](https://zuperdinzzz.vercel.app/)** | Halaman bio link pribadi dengan menu Tautan, Tentang, Proyek, dan Kontak. Kode sumbernya ada di [zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link). |
 
 ---
@@ -57,14 +59,20 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zuperdinzzz&show_icons=true&hide_border=true&title_color=2EA043&icon_color=2EA043&text_color=8B949E&bg_color=00000000" alt="Statistik GitHub zuperdinzzz" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuperdinzzz&layout=compact&hide_border=true&title_color=2EA043&text_color=8B949E&bg_color=00000000" alt="Bahasa yang paling sering dipakai zuperdinzzz" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zuperdinzzz&theme=default" alt="Detail profil GitHub zuperdinzzz" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zuperdinzzz&theme=default" alt="Repo per bahasa zuperdinzzz" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zuperdinzzz&theme=default" alt="Bahasa commit terbanyak zuperdinzzz" />
+
+<img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true" alt="Streak kontribusi GitHub zuperdinzzz" />
 
 </div>
 
 ---
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" alt="Animasi snake kontribusi GitHub zuperdinzzz" />
 
 **Jangan cuma stalking.** Mampir ke [bio link](https://zuperdinzzz.vercel.app/) atau sapa lewat [Discord](https://dsc.gg/dinzzz729).
 
