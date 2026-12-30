@@ -2,7 +2,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/250967618-de30015f-dc5f-4ecf-a49b-ccd2b89776e4.gif" width="600" alt="Banner animasi Girls Who Code" />
 
-# zuperdinzzz
+<img src="./animated-name.svg" width="420" alt="zuperdinzzz" />
 
 <a href="https://zuperdinzzz.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2EA043&center=true&vCenter=true&width=640&lines=Editing+sampai+lupa+waktu;Ctrl%2BZ+penyelamat+hidup;Respawn+lebih+cepat+dari+move+on;Bug%3F+Itu+fitur+tersembunyi;AFK%2C+tapi+tetap+online;Dunia+digital%2C+rumah+kedua" alt="Editing sampai lupa waktu, Ctrl+Z penyelamat hidup, respawn lebih cepat dari move on" />
@@ -39,8 +39,8 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 | Proyek | Deskripsi |
 | --- | --- |
-| 💰 **[DompetMe](https://github.com/zuperdinzzz/dompetme)** | Aplikasi keuangan pribadi gratis & open-source, local-first dan self-hosted untuk Android, Linux, dan Windows. Data tetap di perangkatmu, tanpa cloud pihak ketiga. |
-| 📱 **[DroidVentoy](https://github.com/zuperdinzzz/droidventoy)** | Repo DroidVentoy saya. |
+| 👛 **[DompetMe](https://github.com/zuperdinzzz/dompetme)** | Aplikasi keuangan pribadi gratis & open-source, local-first dan self-hosted untuk Android, Linux, dan Windows. Data tetap di perangkatmu, tanpa cloud pihak ketiga. |
+| 🔌 **[DroidVentoy](https://github.com/zuperdinzzz/droidventoy)** | Repo DroidVentoy saya. |
 | 🔗 **[Bio Link](https://zuperdinzzz.vercel.app/)** | Halaman bio link pribadi dengan menu Tautan, Tentang, Proyek, dan Kontak. Kode sumbernya ada di [zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link). |
 
 ---
@@ -63,6 +63,12 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" />
   <img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" alt="Streak kontribusi GitHub zuperdinzzz" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-act-graph.rodriaum.com/graph?username=zuperdinzzz&bg_color=0D1117&color=2EA043&line=2EA043&point=FFFFFF&area=true&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-act-graph.rodriaum.com/graph?username=zuperdinzzz&bg_color=FFFFFF&color=1A7F37&line=2EA043&point=1A7F37&area=true&hide_border=true" />
+  <img src="https://github-act-graph.rodriaum.com/graph?username=zuperdinzzz&bg_color=FFFFFF&color=1A7F37&line=2EA043&point=1A7F37&area=true&hide_border=true" alt="Diagram aktivitas kontribusi GitHub zuperdinzzz" />
 </picture>
 
 </div>

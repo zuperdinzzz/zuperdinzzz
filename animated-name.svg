@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="90" viewBox="0 0 640 90" role="img" aria-label="zuperdinzzz">
+  <text x="320" y="62" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="56" font-weight="700" letter-spacing="2">
+    zuperdinzzz
+    <animate attributeName="fill" values="#2ea043;#58a6ff;#bc8cff;#f778ba;#ffa657;#2ea043" dur="6s" repeatCount="indefinite" />
+  </text>
+</svg>
