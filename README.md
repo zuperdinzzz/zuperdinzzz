@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="Banner animasi zuperdinzzz" />
+<img src="https://user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif" width="600" alt="Banner animasi laptop coding zuperdinzzz" />
 
 # zuperdinzzz
 
@@ -59,12 +59,7 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zuperdinzzz&theme=default" alt="Detail profil GitHub zuperdinzzz" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zuperdinzzz&theme=default" alt="Repo per bahasa zuperdinzzz" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zuperdinzzz&theme=default" alt="Bahasa commit terbanyak zuperdinzzz" />
-
-<img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true" alt="Streak kontribusi GitHub zuperdinzzz" />
+<img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" alt="Streak kontribusi GitHub zuperdinzzz" />
 
 </div>
 
@@ -72,7 +67,11 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" alt="Animasi snake kontribusi GitHub zuperdinzzz" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" alt="Animasi snake kontribusi GitHub zuperdinzzz" />
+</picture>
 
 **Jangan cuma stalking.** Mampir ke [bio link](https://zuperdinzzz.vercel.app/) atau sapa lewat [Discord](https://dsc.gg/dinzzz729).
 
