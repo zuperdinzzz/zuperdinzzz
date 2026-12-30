@@ -59,7 +59,11 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" alt="Streak kontribusi GitHub zuperdinzzz" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" />
+  <img src="https://streak-stats.demolab.com?user=zuperdinzzz&hide_border=true&background=00000000" alt="Streak kontribusi GitHub zuperdinzzz" />
+</picture>
 
 </div>
 
