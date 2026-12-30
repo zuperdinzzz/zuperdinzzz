@@ -5,7 +5,7 @@
 <img src="./animated-name.svg" width="420" alt="zuperdinzzz" />
 
 <a href="https://zuperdinzzz.vercel.app/">
-  <img src="./typing-text.svg?v=9" width="700" alt="Teks berjalan: Editing sampai lupa waktu, Ctrl+Z penyelamat hidup, Respawn lebih cepat dari move on" />
+  <img src="./typing-text.svg?v=10" width="700" alt="Teks berjalan: Editing sampai lupa waktu, Ctrl+Z penyelamat hidup, Respawn lebih cepat dari move on" />
 </a>
 
 **Editing · Game · Open-source · Arch Linux**
