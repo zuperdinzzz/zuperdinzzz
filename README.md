@@ -83,7 +83,7 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
   <img src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" alt="Animasi snake kontribusi GitHub zuperdinzzz" />
 </picture>
 
-**Jangan cuma stalking.** Mampir ke [bio link](https://zuperdinzzz.vercel.app/) atau sapa lewat [Discord](https://dsc.gg/dinzzz729).
+**Scroll sampai bawah tapi belum follow? Itu stalking premium.** Mampir ke [bio link](https://zuperdinzzz.vercel.app/) atau sapa lewat [Discord](https://dsc.gg/dinzzz729).
 
 *AFK bukan berarti hilang, kadang cuma lagi render.*
 
