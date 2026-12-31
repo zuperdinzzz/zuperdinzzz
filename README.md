@@ -47,6 +47,8 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 ## Tools & Teknologi
 
+<img src="./tech-stack.svg" width="900" alt="Tech stack" />
+
 <div align="center">
 
 [![My Skills](https://skillicons.dev/icons?i=arch,linux,git,github,html,css,js,md&perline=8)](https://skillicons.dev)
