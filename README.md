@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./profile/dist/cards/hero.svg" width="900" alt="zuperdinzzz" />
+
 <img src="https://user-images.githubusercontent.com/74038190/250967618-de30015f-dc5f-4ecf-a49b-ccd2b89776e4.gif" width="600" alt="Banner animasi Girls Who Code" />
 
 <img src="./animated-name.svg" width="420" alt="zuperdinzzz" />
@@ -90,3 +92,8 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 *AFK bukan berarti hilang, kadang cuma lagi render.*
 
 </div>
+
+<img src="./profile/dist/cards/projects.svg" width="900" alt="Featured projects" />
+<img src="./profile/dist/cards/stats.svg" width="900" alt="GitHub stats" />
+<img src="./profile/dist/cards/connect.svg" width="900" alt="Connect" />
+<img src="./profile/dist/cards/footer.svg" width="900" alt="Footer" />
