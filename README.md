@@ -49,9 +49,10 @@ In between, I tinker with digital things, use Arch Linux (yes, that one), and bu
 ## Tools & Tech
 
 
+
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=arch,linux,git,github,html,css,js,md&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=arch,linux,mint,docker,git,github,html,css,js,ts,nodejs,kotlin,rust,python,vscode,discord,figma,obs,vercel,md&perline=10)](https://skillicons.dev)
 
 </div>
 
