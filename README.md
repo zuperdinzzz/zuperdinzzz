@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./profile/dist/cards/hero.svg" width="900" alt="zuperdinzzz" />
 
 <img src="https://user-images.githubusercontent.com/74038190/250967618-de30015f-dc5f-4ecf-a49b-ccd2b89776e4.gif" width="600" alt="Banner animasi Girls Who Code" />
 
@@ -49,7 +48,6 @@ In between, I tinker with digital things, use Arch Linux (yes, that one), and bu
 
 ## Tools & Tech
 
-<img src="./tech-stack.svg" width="900" alt="Tech stack" />
 
 <div align="center">
 
