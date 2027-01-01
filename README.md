@@ -22,32 +22,32 @@
 
 ---
 
-## Tentang Saya
+## About Me
 
-Separuh hidup saya di timeline editing, separuh lagi di lobby game. Sisanya? Loading.
+Half my life is on an editing timeline, the other half in a game lobby. The rest? Loading.
 
-Kalau video belum jadi, itu bukan karena malas, render-nya saja yang lagi mikir keras. Kalau kalah main, itu juga bukan *skill issue*. Lag. Selalu lag.
+If a video is not done, it is not laziness, the render is just thinking hard. If I lose a game, that is not a *skill issue* either. Lag. Always lag.
 
-Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), dan membangun proyek open-source yang benar-benar saya pakai sendiri.
+In between, I tinker with digital things, use Arch Linux (yes, that one), and build open-source projects I actually use myself.
 
-- 🎬 **Editing video** — timeline adalah rumah, `Ctrl+Z` adalah penyelamat
-- 🎮 **Main game** — respawn lebih cepat dari move on
-- 🐧 **Arch Linux** — btw, saya pakai Arch
-- 💻 **Open-source** — bikin, pakai sendiri, bagikan
+- 🎬 **Editing video** — the timeline is home, `Ctrl+Z` is the lifesaver
+- 🎮 **Gaming** — respawn faster than moving on
+- 🐧 **Arch Linux** — btw, I use Arch
+- 💻 **Open-source** — build it, use it, share it
 
 ---
 
-## Proyek Unggulan
+## Featured Projects
 
-| Proyek | Deskripsi |
+| Project | Description |
 | --- | --- |
-| 👛 **[DompetMe](https://github.com/zuperdinzzz/dompetme)** | Aplikasi keuangan pribadi gratis & open-source, local-first dan self-hosted untuk Android, Linux, dan Windows. Data tetap di perangkatmu, tanpa cloud pihak ketiga. |
-| 🔌 **[DroidVentoy](https://github.com/zuperdinzzz/droidventoy)** | Repo DroidVentoy saya. |
-| 🔗 **[Bio Link](https://zuperdinzzz.vercel.app/)** | Halaman bio link pribadi dengan menu Tautan, Tentang, Proyek, dan Kontak. Kode sumbernya ada di [zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link). |
+| 👛 **[DompetMe](https://github.com/zuperdinzzz/dompetme)** | Free and open-source personal finance app, local-first and self-hosted for Android, Linux, and Windows. Your data stays on your device, no third-party cloud. |
+| 🔌 **[DroidVentoy](https://github.com/zuperdinzzz/droidventoy)** | My DroidVentoy repository: USB multiboot from Android, no root. |
+| 🔗 **[Bio Link](https://zuperdinzzz.vercel.app/)** | Personal bio link page with Links, About, Projects, and Contact. Source code at [zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link). |
 
 ---
 
-## Tools & Teknologi
+## Tools & Tech
 
 <img src="./tech-stack.svg" width="900" alt="Tech stack" />
 
@@ -59,7 +59,7 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
 
 ---
 
-## Statistik GitHub
+## GitHub Stats
 
 <div align="center">
 
@@ -87,13 +87,9 @@ Di sela-selanya saya ngoprek dunia digital, pakai Arch Linux (iya, yang itu), da
   <img src="https://raw.githubusercontent.com/zuperdinzzz/zuperdinzzz/output/github-snake.svg" alt="Animasi snake kontribusi GitHub zuperdinzzz" />
 </picture>
 
-**Scroll sampai bawah tapi belum follow? Itu stalking premium.** Mampir ke [bio link](https://zuperdinzzz.vercel.app/) atau sapa lewat [Discord](https://dsc.gg/dinzzz729).
+**Scrolled this far but not following yet? That is premium stalking.** Visit my [bio link](https://zuperdinzzz.vercel.app/) or say hi on [Discord](https://dsc.gg/dinzzz729).
 
-*AFK bukan berarti hilang, kadang cuma lagi render.*
+*AFK does not mean gone, sometimes I am just rendering.*
 
 </div>
 
-<img src="./profile/dist/cards/projects.svg" width="900" alt="Featured projects" />
-<img src="./profile/dist/cards/stats.svg" width="900" alt="GitHub stats" />
-<img src="./profile/dist/cards/connect.svg" width="900" alt="Connect" />
-<img src="./profile/dist/cards/footer.svg" width="900" alt="Footer" />
